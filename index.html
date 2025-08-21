@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Operador Spread - JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Exercícios com Spread Operator</h1>
+
+  <section>
+    <h2>1️⃣ Criar Lista de Compras</h2>
+    <button onclick="criarListaCompras()">Gerar Lista</button>
+  </section>
+
+  <section>
+    <h2>2️⃣ Atualizar Perfil de Usuário</h2>
+    <input type="text" id="usuarioNome" placeholder="Nome">
+    <input type="email" id="usuarioEmail" placeholder="Email">
+    <br>
+    <button onclick="atualizarUsuario()">Atualizar Usuário</button>
+  </section>
+
+  <section>
+    <h2>3️⃣ Lista de Convidados com argumentos Spread</h2>
+    <input type="text" id="nomesConvidados" placeholder="Digite nomes separados por vírgula">
+    <br>
+    <button onclick="listarConvidados()">Listar Convidados</button>
+  </section>
+
+  <section>
+    <h2>4️⃣ Clonar Array de Músicas</h2>
+    <button onclick="clonarMusicas()">Clonar Músicas</button>
+  </section>
+
+  <section>
+    <h2>5️⃣ Mesclar Objetos de Filmes</h2>
+    <input type="text" id="filmeTitulo" placeholder="Título do Filme">
+    <input type="text" id="filmeDiretor" placeholder="Diretor">
+    <input type="text" id="filmeAno" placeholder="Ano">
+    <input type="text" id="filmeGenero" placeholder="Gênero">
+    <br>
+    <button onclick="mesclarFilmes()">Mesclar Dados do Filme</button>
+  </section>
+
+  <section>
+    <h2>6️⃣ Criar Menu de Restaurante</h2>
+    <button onclick="criarMenu()">Mostrar Menu</button>
+  </section>
+
+  <div id="saida"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
